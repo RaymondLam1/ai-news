@@ -87,7 +87,7 @@
   "ComposioHQ/awesome-codex-skills": "2026-04-28",
   "penpot/penpot": "2026-06-18",
   "microsoft/VibeVoice": "2026-07-30",
-  "TauricResearch/TradingAgents": "2026-10-26",
+  "TauricResearch/TradingAgents": "2026-12-05",
   "deepseek-ai/DeepSeek-V3": "2026-04-28",
   "HunxByts/GhostTrack": "2026-04-29",
   "fspecii/ace-step-ui": "2026-04-29",
@@ -735,5 +735,12 @@
   "jquery/jquery": "2026-11-19",
   "appwrite/appwrite": "2026-11-19",
   "openvinotoolkit/openvino": "2026-11-20",
-  "mjmirza/app-store-compliance": "2026-11-20"
+  "mjmirza/app-store-compliance": "2026-11-20",
+  "bitcoin/bitcoin": "2026-12-05",
+  "thesysdev/openui": "2026-12-05",
+  "andrewyng/openworker": "2026-12-05",
+  "Universidade-Livre/ciencia-da-computacao": "2026-12-05",
+  "ravindu644/Droidspaces-OSS": "2026-12-05",
+  "BitterSecurity/Decepticon": "2026-12-05",
+  "Infisical/infisical": "2026-12-05"
 }
