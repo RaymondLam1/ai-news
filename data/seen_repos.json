@@ -140,7 +140,7 @@
   "ChromeDevTools/chrome-devtools-mcp": "2026-11-14",
   "masterking32/MasterDnsVPN": "2026-06-11",
   "playcanvas/supersplat": "2026-05-10",
-  "jundot/omlx": "2026-08-18",
+  "jundot/omlx": "2026-12-06",
   "affaan-m/everything-claude-code": "2026-05-11",
   "yikart/AiToEarn": "2026-05-12",
   "tinyhumansai/openhuman": "2026-08-24",
@@ -169,7 +169,7 @@
   "dograh-hq/dograh": "2026-05-18",
   "Light-Heart-Labs/DreamServer": "2026-05-18",
   "Imbad0202/academic-research-skills": "2026-09-02",
-  "ggml-org/llama.cpp": "2026-05-19",
+  "ggml-org/llama.cpp": "2026-12-06",
   "humanlayer/12-factor-agents": "2026-05-19",
   "NVlabs/Sana": "2026-05-19",
   "anthropics/claude-plugins-official": "2026-08-27",
@@ -497,7 +497,7 @@
   "NVIDIA-NeMo/Switchyard": "2026-08-13",
   "ZuodaoTech/everyone-can-use-english": "2026-09-20",
   "cactus-compute/needle": "2026-08-14",
-  "unslothai/unsloth": "2026-08-14",
+  "unslothai/unsloth": "2026-12-06",
   "megadose/holehe": "2026-08-14",
   "smicallef/spiderfoot": "2026-08-14",
   "holaboss-ai/holaOS": "2026-08-14",
@@ -742,5 +742,7 @@
   "Universidade-Livre/ciencia-da-computacao": "2026-12-05",
   "ravindu644/Droidspaces-OSS": "2026-12-05",
   "BitterSecurity/Decepticon": "2026-12-05",
-  "Infisical/infisical": "2026-12-05"
+  "Infisical/infisical": "2026-12-05",
+  "Niko1221/Strata": "2026-12-06",
+  "figma/mcp-server-guide": "2026-12-06"
 }
