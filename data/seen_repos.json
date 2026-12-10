@@ -8,7 +8,7 @@
   "chrislgarry/Apollo-11": "2026-07-23",
   "virattt/ai-hedge-fund": "2026-07-13",
   "shiyu-coder/Kronos": "2026-10-22",
-  "NousResearch/hermes-agent": "2026-08-25",
+  "NousResearch/hermes-agent": "2026-12-10",
   "anthropics/claude-cookbooks": "2026-07-10",
   "shanraisshan/claude-code-best-practice": "2026-06-24",
   "goldbergyoni/nodebestpractices": "2026-11-21",
@@ -47,7 +47,7 @@
   "pingdotgg/t3code": "2026-10-04",
   "paperless-ngx/paperless-ngx": "2026-09-21",
   "ruvnet/RuView": "2026-11-10",
-  "koala73/worldmonitor": "2026-07-22",
+  "koala73/worldmonitor": "2026-12-10",
   "pi-hole/pi-hole": "2026-04-21",
   "XTLS/Xray-core": "2026-04-21",
   "zilliztech/claude-context": "2026-04-22",
@@ -756,5 +756,8 @@
   "langbot-app/LangBot": "2026-12-09",
   "ethanplusai/sellbird": "2026-12-09",
   "rancher/rancher": "2026-12-09",
-  "XiaomingX/ai-money-maker-handbook": "2026-12-09"
+  "XiaomingX/ai-money-maker-handbook": "2026-12-09",
+  "forcedotcom/sf-skills": "2026-12-10",
+  "zed-industries/gpui": "2026-12-10",
+  "MiniMax-AI/minimax-code": "2026-12-10"
 }
