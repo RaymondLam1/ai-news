@@ -532,7 +532,7 @@
   "anthropics/claude-plugins-community": "2026-08-25",
   "AgriciDaniel/claude-obsidian": "2026-08-25",
   "tt-a1i/archify": "2026-08-27",
-  "DietrichGebert/ponytail": "2026-10-01",
+  "DietrichGebert/ponytail": "2026-12-11",
   "ConardLi/garden-skills": "2026-11-06",
   "bilawalsidhu/gods-eye-view": "2026-08-28",
   "JetBrains/go-modern-guidelines": "2026-08-28",
@@ -592,7 +592,7 @@
   "Homebrew/BrewUI": "2026-09-16",
   "danny-avila/LibreChat": "2026-09-16",
   "MG1937/ASC": "2026-09-16",
-  "cloudflare/security-audit-skill": "2026-10-21",
+  "cloudflare/security-audit-skill": "2026-12-11",
   "abue-ammar/tinycast": "2026-09-17",
   "ankitects/anki": "2026-09-17",
   "Tencent/BrowserSkill": "2026-09-18",
@@ -759,5 +759,9 @@
   "XiaomingX/ai-money-maker-handbook": "2026-12-09",
   "forcedotcom/sf-skills": "2026-12-10",
   "zed-industries/gpui": "2026-12-10",
-  "MiniMax-AI/minimax-code": "2026-12-10"
+  "MiniMax-AI/minimax-code": "2026-12-10",
+  "KKKKhazix/khazix-skills": "2026-12-11",
+  "MervinPraison/PraisonAI": "2026-12-11",
+  "weave-os/router": "2026-12-11",
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": "2026-12-11"
 }
