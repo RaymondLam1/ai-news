@@ -7,7 +7,7 @@
   "obra/superpowers": "2026-11-28",
   "chrislgarry/Apollo-11": "2026-07-23",
   "virattt/ai-hedge-fund": "2026-07-13",
-  "shiyu-coder/Kronos": "2026-10-22",
+  "shiyu-coder/Kronos": "2026-12-13",
   "NousResearch/hermes-agent": "2026-12-10",
   "anthropics/claude-cookbooks": "2026-07-10",
   "shanraisshan/claude-code-best-practice": "2026-06-24",
@@ -56,7 +56,7 @@
   "HKUDS/RAG-Anything": "2026-04-22",
   "sansan0/TrendRadar": "2026-04-22",
   "langfuse/langfuse": "2026-04-23",
-  "KeygraphHQ/shannon": "2026-04-23",
+  "KeygraphHQ/shannon": "2026-12-13",
   "open-metadata/OpenMetadata": "2026-04-23",
   "AIDC-AI/Pixelle-Video": "2026-04-23",
   "Z4nzu/hackingtool": "2026-04-23",
@@ -420,7 +420,7 @@
   "earthtojake/text-to-cad": "2026-09-10",
   "oblien/openship": "2026-09-30",
   "tradesdontlie/tradingview-mcp": "2026-09-19",
-  "AlexsJones/llmfit": "2026-09-11",
+  "AlexsJones/llmfit": "2026-12-13",
   "hyprwm/Hyprland": "2026-11-03",
   "schollz/croc": "2026-07-23",
   "likec4/likec4": "2026-07-23",
@@ -765,5 +765,7 @@
   "weave-os/router": "2026-12-11",
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": "2026-12-11",
   "BaaRai/ARTEX": "2026-12-12",
-  "twobirdsfly/Hentai-Park": "2026-12-12"
+  "twobirdsfly/Hentai-Park": "2026-12-12",
+  "antoniaci/blackbird": "2026-12-13",
+  "abhinavxd/libredesk": "2026-12-13"
 }
