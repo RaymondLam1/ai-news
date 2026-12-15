@@ -73,7 +73,7 @@
   "codecrafters-io/build-your-own-x": "2026-07-18",
   "deepseek-ai/DeepEP": "2026-04-25",
   "microsoft/typescript-go": "2026-04-25",
-  "mattpocock/skills": "2026-11-08",
+  "mattpocock/skills": "2026-12-15",
   "davila7/claude-code-templates": "2026-09-23",
   "RooCodeInc/Roo-Code": "2026-04-26",
   "CJackHwang/ds2api": "2026-04-26",
@@ -239,7 +239,7 @@
   "CopilotKit/CopilotKit": "2026-06-06",
   "Panniantong/Agent-Reach": "2026-10-27",
   "mvanhorn/last30days-skill": "2026-11-17",
-  "openai/plugins": "2026-09-10",
+  "openai/plugins": "2026-12-15",
   "MemPalace/mempalace": "2026-06-06",
   "sveltejs/svelte": "2026-11-18",
   "nginx/nginx": "2026-11-20",
@@ -769,5 +769,6 @@
   "antoniaci/blackbird": "2026-12-13",
   "abhinavxd/libredesk": "2026-12-13",
   "horizon-rust/horizon": "2026-12-14",
-  "openai/openai-cookbook": "2026-12-14"
+  "openai/openai-cookbook": "2026-12-14",
+  "danieldaeschle/rusty-teams": "2026-12-15"
 }
