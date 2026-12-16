@@ -10,7 +10,7 @@
   "shiyu-coder/Kronos": "2026-12-13",
   "NousResearch/hermes-agent": "2026-12-10",
   "anthropics/claude-cookbooks": "2026-07-10",
-  "shanraisshan/claude-code-best-practice": "2026-06-24",
+  "shanraisshan/claude-code-best-practice": "2026-12-16",
   "goldbergyoni/nodebestpractices": "2026-11-21",
   "nestjs/nest": "2026-11-21",
   "DovAmir/awesome-design-patterns": "2026-11-21",
@@ -225,9 +225,9 @@
   "chopratejas/headroom": "2026-06-03",
   "reconurge/flowsint": "2026-06-03",
   "stefan-jansen/machine-learning-for-trading": "2026-06-03",
-  "jamwithai/production-agentic-rag-course": "2026-06-03",
+  "jamwithai/production-agentic-rag-course": "2026-12-16",
   "Open-LLM-VTuber/Open-LLM-VTuber": "2026-06-03",
-  "aquasecurity/trivy": "2026-06-04",
+  "aquasecurity/trivy": "2026-12-16",
   "opendataloader-project/opendataloader-pdf": "2026-06-04",
   "lyogavin/airllm": "2026-07-19",
   "PaddlePaddle/PaddleOCR": "2026-06-05",
@@ -770,5 +770,8 @@
   "abhinavxd/libredesk": "2026-12-13",
   "horizon-rust/horizon": "2026-12-14",
   "openai/openai-cookbook": "2026-12-14",
-  "danieldaeschle/rusty-teams": "2026-12-15"
+  "danieldaeschle/rusty-teams": "2026-12-15",
+  "Zaneris/passenger": "2026-12-16",
+  "vllm-project/vllm-ascend": "2026-12-16",
+  "gofiber/fiber": "2026-12-16"
 }
