@@ -317,7 +317,7 @@
   "alibaba/page-agent": "2026-06-26",
   "IceWhaleTech/CasaOS": "2026-06-26",
   "simplex-chat/simplex-chat": "2026-06-27",
-  "commaai/openpilot": "2026-06-27",
+  "commaai/openpilot": "2026-12-18",
   "grafana/grafana": "2026-06-27",
   "ripienaar/free-for-dev": "2026-06-27",
   "opendatalab/MinerU": "2026-06-27",
@@ -773,5 +773,6 @@
   "danieldaeschle/rusty-teams": "2026-12-15",
   "Zaneris/passenger": "2026-12-16",
   "vllm-project/vllm-ascend": "2026-12-16",
-  "gofiber/fiber": "2026-12-16"
+  "gofiber/fiber": "2026-12-16",
+  "google-gemini/gemini-skills": "2026-12-18"
 }
