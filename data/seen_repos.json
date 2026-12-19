@@ -655,7 +655,7 @@
   "wshobson/agents": "2026-10-21",
   "vllm-project/vllm": "2026-10-22",
   "supabase/supabase": "2026-10-22",
-  "php/php-src": "2026-10-23",
+  "php/php-src": "2026-12-19",
   "fastapi/fastapi": "2026-10-23",
   "Meloong-Git/PCL": "2026-10-23",
   "Renhuai123/ziwei-doushu": "2026-10-24",
@@ -774,5 +774,9 @@
   "Zaneris/passenger": "2026-12-16",
   "vllm-project/vllm-ascend": "2026-12-16",
   "gofiber/fiber": "2026-12-16",
-  "google-gemini/gemini-skills": "2026-12-18"
+  "google-gemini/gemini-skills": "2026-12-18",
+  "Leonxlnx/cinetic": "2026-12-19",
+  "unitycatalog/unitycatalog": "2026-12-19",
+  "fastrepl/anarlog": "2026-12-19",
+  "Ebony-Vinyl/dsh-our-free-model": "2026-12-19"
 }
