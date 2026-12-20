@@ -463,7 +463,7 @@
   "NomaDamas/k-skill": "2026-08-03",
   "firecrawl/pdf-inspector": "2026-08-04",
   "esengine/DeepSeek-Reasonix": "2026-08-04",
-  "antirez/ds4": "2026-08-04",
+  "antirez/ds4": "2026-12-20",
   "uber/ADR": "2026-08-05",
   "webpack/webpack": "2026-08-05",
   "gabime/spdlog": "2026-08-05",
@@ -510,7 +510,7 @@
   "basecamp/omarchy": "2026-08-17",
   "nautechsystems/nautilus_trader": "2026-08-18",
   "akitaonrails/ai-memory": "2026-09-22",
-  "immich-app/immich": "2026-08-18",
+  "immich-app/immich": "2026-12-20",
   "agalwood/Motrix": "2026-08-18",
   "chaitanyagiri/munder-difflin": "2026-08-19",
   "volcengine/OpenViking": "2026-08-19",
@@ -778,5 +778,11 @@
   "Leonxlnx/cinetic": "2026-12-19",
   "unitycatalog/unitycatalog": "2026-12-19",
   "fastrepl/anarlog": "2026-12-19",
-  "Ebony-Vinyl/dsh-our-free-model": "2026-12-19"
+  "Ebony-Vinyl/dsh-our-free-model": "2026-12-19",
+  "google/GNM": "2026-12-20",
+  "sickn33/agentic-awesome-skills": "2026-12-20",
+  "HiveForensics-AI/knolo-core": "2026-12-20",
+  "NVIDIA/physicsnemo": "2026-12-20",
+  "0x4m4/hexstrike-ai": "2026-12-20",
+  "seemoo-lab/openhaystack": "2026-12-20"
 }
