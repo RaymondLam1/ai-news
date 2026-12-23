@@ -247,7 +247,7 @@
   "opencv/opencv": "2026-06-08",
   "RyanCodrai/turbovec": "2026-07-18",
   "TapXWorld/ChinaTextbook": "2026-08-07",
-  "google/skills": "2026-11-06",
+  "google/skills": "2026-12-23",
   "refactoringhq/tolaria": "2026-06-09",
   "santifer/career-ops": "2026-08-18",
   "phuryn/pm-skills": "2026-06-09",
@@ -429,7 +429,7 @@
   "block/buzz": "2026-11-14",
   "Pumpkin-MC/Pumpkin": "2026-07-24",
   "citrolabs/ego-lite": "2026-07-24",
-  "alibaba/open-code-review": "2026-11-14",
+  "alibaba/open-code-review": "2026-12-23",
   "Automattic/harper": "2026-07-25",
   "yorukot/superfile": "2026-07-25",
   "CoreBunch/Instatic": "2026-07-25",
@@ -788,5 +788,8 @@
   "google-research/harness2": "2026-12-21",
   "openhackai/OpenHack": "2026-12-21",
   "NVIDIA/garak": "2026-12-22",
-  "HuskerMinion/techo5": "2026-12-22"
+  "HuskerMinion/techo5": "2026-12-22",
+  "NVIDIA/NOCA": "2026-12-23",
+  "deepseek-ai/3FS": "2026-12-23",
+  "MengTo/Skills": "2026-12-23"
 }
