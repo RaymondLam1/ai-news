@@ -190,7 +190,7 @@
   "presenton/presenton": "2026-05-24",
   "multica-ai/multica": "2026-05-24",
   "anthropics/knowledge-work-plugins": "2026-10-21",
-  "earendil-works/pi": "2026-10-02",
+  "earendil-works/pi": "2026-12-25",
   "manaflow-ai/cmux": "2026-10-08",
   "666ghj/MiroFish": "2026-09-15",
   "affaan-m/ECC": "2026-12-22",
@@ -307,7 +307,7 @@
   "interviewstreet/hiring-agent": "2026-06-25",
   "flutter/flutter": "2026-06-25",
   "andreknieriem/headunit-revived": "2026-06-25",
-  "stablyai/orca": "2026-10-21",
+  "stablyai/orca": "2026-12-25",
   "google-labs-code/design.md": "2026-06-25",
   "kunchenguid/no-mistakes": "2026-06-25",
   "xbtlin/ai-berkshire": "2026-06-26",
@@ -798,5 +798,11 @@
   "solidjs/solid": "2026-12-24",
   "dmlc/xgboost": "2026-12-24",
   "electron/electron": "2026-12-24",
-  "eslint/eslint": "2026-12-24"
+  "eslint/eslint": "2026-12-24",
+  "nextlevelbuilder/ui-ux-pro-max-skill": "2026-12-25",
+  "google-gemini/demolab": "2026-12-25",
+  "kalil0321/reverse-api-engineer": "2026-12-25",
+  "f/prompts.chat": "2026-12-25",
+  "hacksider/Deep-Live-Cam": "2026-12-25",
+  "BerriAI/litellm": "2026-12-25"
 }
