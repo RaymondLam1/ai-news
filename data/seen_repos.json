@@ -626,7 +626,7 @@
   "tensorflow/tensorflow": "2026-09-27",
   "openbao/openbao": "2026-09-27",
   "microsoft/vscode": "2026-11-07",
-  "anthropics/claude-code-action": "2026-09-27",
+  "anthropics/claude-code-action": "2026-12-27",
   "InfinityLoop1308/PipePipe": "2026-09-28",
   "vercel-labs/scriptc": "2026-09-28",
   "mvschwarz/openrig": "2026-09-28",
@@ -701,7 +701,7 @@
   "angular/angular": "2026-11-07",
   "symfony/symfony": "2026-11-07",
   "prometheus/prometheus": "2026-11-07",
-  "meta/astryx": "2026-11-08",
+  "meta/astryx": "2026-12-27",
   "sherlock-project/sherlock": "2026-11-08",
   "astral-sh/ruff": "2026-11-08",
   "mbillow/localthings": "2026-11-08",
@@ -809,5 +809,10 @@
   "Gamer92000/echo-dot-assist": "2026-12-26",
   "ccch1mneyyy/dsh-TUI": "2026-12-26",
   "pydantic/monty": "2026-12-26",
-  "armanlife/arman-vpn-client": "2026-12-26"
+  "armanlife/arman-vpn-client": "2026-12-26",
+  "Thysrael/Horizon": "2026-12-27",
+  "0x0funky/agent-sprite-forge": "2026-12-27",
+  "google/or-tools": "2026-12-27",
+  "future-agi/future-agi": "2026-12-27",
+  "sergebulaev/linkedin-skills": "2026-12-27"
 }
