@@ -237,7 +237,7 @@
   "github/copilot-sdk": "2026-07-18",
   "openclaw/openclaw-windows-node": "2026-06-05",
   "CopilotKit/CopilotKit": "2026-06-06",
-  "Panniantong/Agent-Reach": "2026-10-27",
+  "Panniantong/Agent-Reach": "2026-12-28",
   "mvanhorn/last30days-skill": "2026-11-17",
   "openai/plugins": "2026-12-15",
   "MemPalace/mempalace": "2026-06-06",
@@ -320,7 +320,7 @@
   "commaai/openpilot": "2026-12-18",
   "grafana/grafana": "2026-06-27",
   "ripienaar/free-for-dev": "2026-06-27",
-  "opendatalab/MinerU": "2026-06-27",
+  "opendatalab/MinerU": "2026-12-28",
   "alchaincyf/zhangxuefeng-skill": "2026-06-27",
   "hugohe3/ppt-master": "2026-08-13",
   "NanmiCoder/MediaCrawler": "2026-07-30",
@@ -425,7 +425,7 @@
   "schollz/croc": "2026-07-23",
   "likec4/likec4": "2026-07-23",
   "ComposioHQ/awesome-claude-skills": "2026-10-01",
-  "agegr/pi-web": "2026-07-23",
+  "agegr/pi-web": "2026-12-28",
   "block/buzz": "2026-11-14",
   "Pumpkin-MC/Pumpkin": "2026-07-24",
   "citrolabs/ego-lite": "2026-07-24",
@@ -814,5 +814,9 @@
   "0x0funky/agent-sprite-forge": "2026-12-27",
   "google/or-tools": "2026-12-27",
   "future-agi/future-agi": "2026-12-27",
-  "sergebulaev/linkedin-skills": "2026-12-27"
+  "sergebulaev/linkedin-skills": "2026-12-27",
+  "openai/whisper": "2026-12-28",
+  "yushui2022/Moltskin-Browser": "2026-12-28",
+  "HeyPuter/everything": "2026-12-28",
+  "lusor-ai/lusor": "2026-12-28"
 }
