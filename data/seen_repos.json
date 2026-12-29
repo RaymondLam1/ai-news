@@ -818,5 +818,7 @@
   "openai/whisper": "2026-12-28",
   "yushui2022/Moltskin-Browser": "2026-12-28",
   "HeyPuter/everything": "2026-12-28",
-  "lusor-ai/lusor": "2026-12-28"
+  "lusor-ai/lusor": "2026-12-28",
+  "thisnick/agent-wechat": "2026-12-29",
+  "NVIDIA/warp": "2026-12-29"
 }
