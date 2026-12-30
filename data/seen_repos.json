@@ -220,7 +220,7 @@
   "github/docs": "2026-06-01",
   "FareedKhan-dev/train-llm-from-scratch": "2026-06-01",
   "supermemoryai/supermemory": "2026-09-19",
-  "pbakaus/impeccable": "2026-10-25",
+  "pbakaus/impeccable": "2026-12-30",
   "godotengine/godot": "2026-06-02",
   "chopratejas/headroom": "2026-06-03",
   "reconurge/flowsint": "2026-06-03",
@@ -493,7 +493,7 @@
   "huggingface/transformers": "2026-08-12",
   "cathrynlavery/diagram-design": "2026-11-20",
   "macro-inc/macro": "2026-10-29",
-  "infiniflow/ragflow": "2026-08-13",
+  "infiniflow/ragflow": "2026-12-30",
   "NVIDIA-NeMo/Switchyard": "2026-08-13",
   "ZuodaoTech/everyone-can-use-english": "2026-09-20",
   "cactus-compute/needle": "2026-08-14",
@@ -820,5 +820,6 @@
   "HeyPuter/everything": "2026-12-28",
   "lusor-ai/lusor": "2026-12-28",
   "thisnick/agent-wechat": "2026-12-29",
-  "NVIDIA/warp": "2026-12-29"
+  "NVIDIA/warp": "2026-12-29",
+  "shinyobjectz/raea": "2026-12-30"
 }
