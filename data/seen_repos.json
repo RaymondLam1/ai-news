@@ -96,7 +96,7 @@
   "warpdotdev/warp": "2026-04-30",
   "1jehuang/jcode": "2026-12-21",
   "ZhuLinsen/daily_stock_analysis": "2026-11-10",
-  "soxoj/maigret": "2026-06-11",
+  "soxoj/maigret": "2027-01-01",
   "iamgio/quarkdown": "2026-05-01",
   "ghostty-org/ghostty": "2026-05-01",
   "ForrestKnight/open-source-cs": "2026-05-01",
@@ -298,7 +298,7 @@
   "calesthio/OpenMontage": "2026-10-05",
   "tursodatabase/turso": "2026-06-21",
   "tw93/Pake": "2026-06-21",
-  "bytedance/deer-flow": "2026-09-08",
+  "bytedance/deer-flow": "2027-01-01",
   "mikumifa/biliTickerBuy": "2026-06-22",
   "Stirling-Tools/Stirling-PDF": "2026-06-23",
   "garrytan/gstack": "2026-11-05",
@@ -821,5 +821,8 @@
   "lusor-ai/lusor": "2026-12-28",
   "thisnick/agent-wechat": "2026-12-29",
   "NVIDIA/warp": "2026-12-29",
-  "shinyobjectz/raea": "2026-12-30"
+  "shinyobjectz/raea": "2026-12-30",
+  "hatchet-dev/hatchet": "2027-01-01",
+  "physicsdolphin/nv-uefi-unlocker": "2027-01-01",
+  "OpenBMB/MiniCPM-o": "2027-01-01"
 }
