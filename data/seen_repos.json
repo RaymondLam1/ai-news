@@ -67,7 +67,7 @@
   "PowerShell/PowerShell": "2026-04-24",
   "cline/cline": "2026-04-24",
   "microsoft/onnxruntime": "2026-04-24",
-  "google/osv-scanner": "2026-04-25",
+  "google/osv-scanner": "2027-01-02",
   "PostHog/posthog": "2026-08-21",
   "dani-garcia/vaultwarden": "2026-09-15",
   "codecrafters-io/build-your-own-x": "2026-07-18",
@@ -120,7 +120,7 @@
   "LearningCircuit/local-deep-research": "2026-05-06",
   "addyosmani/agent-skills": "2026-11-11",
   "PriorLabs/TabPFN": "2026-05-07",
-  "LadybirdBrowser/ladybird": "2026-08-09",
+  "LadybirdBrowser/ladybird": "2027-01-02",
   "InsForge/InsForge": "2026-05-07",
   "anthropics/financial-services": "2026-09-21",
   "cheahjs/free-llm-api-resources": "2026-05-07",
@@ -441,7 +441,7 @@
   "jenkinsci/jenkins": "2026-07-28",
   "vudovn/ag-kit": "2026-07-28",
   "hello245m/free-stockdb": "2026-07-29",
-  "huggingface/speech-to-speech": "2026-07-29",
+  "huggingface/speech-to-speech": "2027-01-02",
   "virgiliojr94/book-to-skill": "2026-07-29",
   "paperswithbacktest/awesome-systematic-trading": "2026-07-29",
   "microsoft/agent-governance-toolkit": "2026-07-29",
@@ -824,5 +824,6 @@
   "shinyobjectz/raea": "2026-12-30",
   "hatchet-dev/hatchet": "2027-01-01",
   "physicsdolphin/nv-uefi-unlocker": "2027-01-01",
-  "OpenBMB/MiniCPM-o": "2027-01-01"
+  "OpenBMB/MiniCPM-o": "2027-01-01",
+  "t8y2/motty": "2027-01-02"
 }
